@@ -1,6 +1,6 @@
 # Zippto Night Owl – Business & Data Analytics
 
-**Author:** Pranjal Prajapati  
+**Author:** Devansh Jha  
 **Project:** India AI Open – Data Analyst Assessment, Round 2
 
 ## Project Overview
