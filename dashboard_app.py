@@ -13,7 +13,7 @@ st.set_page_config(
 base = Path(__file__).resolve().parent
 
 # Dashboard styling
-st.markdown("""
+st.html("""
 <style>
 .stApp {
     background: radial-gradient(
@@ -58,7 +58,7 @@ h1, h2, h3 {
     color: #38BDF8 !important;
 }
 </style>
-""", unsafe_allow_html=True)
+""")
 
 
 # Load dashboard data
@@ -92,12 +92,12 @@ with logo:
     )
 
 with heading:
-    st.markdown("""
+    st.html("""
     <h1 style="margin:0;">ZIPPTO NIGHT OWL</h1>
     <p style="color:#94A3B8;">
     Executive Intelligence Dashboard
     </p>
-    """, unsafe_allow_html=True)
+    """)
 
 
 # Dashboard navigation
